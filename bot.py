@@ -15,7 +15,7 @@ from telegram.ext import (
 BOT_TOKEN = os.getenv("BOT_TOKEN")
 
 # Replace this with your published HTTPS website URL
-WEB_APP_URL = "https://YOUR-WEBSITE-URL"
+WEB_APP_URL = "https://mahammedh369-spec.github.io/-I_AI_platform_bot/"
 
 async def start(
     update: Update,
