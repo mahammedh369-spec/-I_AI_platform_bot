@@ -30,28 +30,30 @@ if (window.Telegram && window.Telegram.WebApp) {
 
   console.log("Telegram Mini App connected!");
 }
-const form = document.getElementById("registerForm");
+document.addEventListener("DOMContentLoaded", () => {
+  const form = document.getElementById("registerForm");
 
-if (form) {
-  form.addEventListener("submit", function(event) {
+  if (!form) {
+    alert("Registration form not found!");
+    return;
+  }
+
+  form.addEventListener("submit", (event) => {
     event.preventDefault();
 
-    const name = document.getElementById("fullName").value;
+    const name = document.getElementById("fullName").value.trim();
     const level = document.getElementById("level").value;
     const course = document.getElementById("course").value;
-
     const message = document.getElementById("registerMessage");
 
-    message.textContent =
-      "Thank you, " + name +
-      "! Your registration details are ready. Insha'Allah!";
+    if (!name || !level || !course) {
+      message.textContent = "Please complete all fields.";
+      return;
+    }
 
-    console.log({
-      name: name,
-      level: level,
-      course: course
-    });
+    message.textContent =
+      "Registration successful! Welcome to ILM & IMAN, " + name + ". Insha'Allah!";
 
     form.reset();
   });
-}
+});
