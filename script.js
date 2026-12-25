@@ -30,6 +30,7 @@ if (window.Telegram && window.Telegram.WebApp) {
 
   console.log("Telegram Mini App connected!");
 }
+
 document.addEventListener("DOMContentLoaded", () => {
 
   const form = document.getElementById("registerForm");
