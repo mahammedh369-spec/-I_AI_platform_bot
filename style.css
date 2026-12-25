@@ -83,3 +83,34 @@ footer {
   padding: 25px;
   color: #d8c78e;
 }
+
+input, select {
+  width: 100%;
+  padding: 13px;
+  margin-top: 8px;
+  border-radius: 8px;
+  border: 1px solid #c9a64b;
+  background: #ffffff;
+  color: #172b22;
+  font-size: 16px;
+}
+
+label {
+  display: block;
+  text-align: left;
+  color: #f0d47e;
+  font-weight: bold;
+}
+
+button {
+  background: #c9a64b;
+  color: #071b16;
+  border: none;
+  border-radius: 9px;
+  padding: 14px;
+  width: 100%;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
