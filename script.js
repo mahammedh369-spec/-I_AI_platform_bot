@@ -32,12 +32,7 @@ if (window.Telegram && window.Telegram.WebApp) {
 }
 document.addEventListener("DOMContentLoaded", () => {
   const form = document.getElementById("registerForm");
-
-  if (!form) {
-    alert("Registration form not found!");
-    return;
-  }
-
+  
   form.addEventListener("submit", (event) => {
     event.preventDefault();
 
