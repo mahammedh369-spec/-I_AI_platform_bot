@@ -30,3 +30,28 @@ if (window.Telegram && window.Telegram.WebApp) {
 
   console.log("Telegram Mini App connected!");
 }
+const form = document.getElementById("registerForm");
+
+if (form) {
+  form.addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    const name = document.getElementById("fullName").value;
+    const level = document.getElementById("level").value;
+    const course = document.getElementById("course").value;
+
+    const message = document.getElementById("registerMessage");
+
+    message.textContent =
+      "Thank you, " + name +
+      "! Your registration details are ready. Insha'Allah!";
+
+    console.log({
+      name: name,
+      level: level,
+      course: course
+    });
+
+    form.reset();
+  });
+}
