@@ -1,6 +1,6 @@
 
 // ILM & IMAN Mini App
-
+alert("ILM & IMAN JavaScript is working!");
 function openSection(section) {
   const messages = {
     courses: "Islamic Courses",
