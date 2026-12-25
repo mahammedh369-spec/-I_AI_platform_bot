@@ -56,27 +56,21 @@ if (form) {
   });
 }
 
-// ILM & IMAN Member Registration
+document.addEventListener("DOMContentLoaded", function () {
+  const form = document.getElementById("registerForm");
 
-const registrationForm =
-  document.getElementById("registerForm");
+  if (!form) {
+    console.log("Registration form not found.");
+    return;
+  }
 
-if (registrationForm) {
-  registrationForm.addEventListener("submit", function(event) {
-
+  form.addEventListener("submit", function (event) {
     event.preventDefault();
 
-    const name =
-      document.getElementById("fullName").value.trim();
-
-    const level =
-      document.getElementById("level").value;
-
-    const course =
-      document.getElementById("course").value;
-
-    const message =
-      document.getElementById("registerMessage");
+    const name = document.getElementById("fullName").value.trim();
+    const level = document.getElementById("level").value;
+    const course = document.getElementById("course").value;
+    const message = document.getElementById("registerMessage");
 
     if (!name || !level || !course) {
       message.textContent = "Please complete all fields.";
@@ -84,16 +78,8 @@ if (registrationForm) {
     }
 
     message.textContent =
-      "Registration received, " + name +
-      "! Welcome to ILM & IMAN. Insha'Allah!";
+      "Welcome, " + name + "! Registration received. Insha'Allah!";
 
-    console.log("Registration:", {
-      name: name,
-      level: level,
-      course: course
-    });
-
-    registrationForm.reset();
+    form.reset();
   });
-}
-
+});
