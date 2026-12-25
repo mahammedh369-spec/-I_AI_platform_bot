@@ -55,31 +55,3 @@ if (form) {
     form.reset();
   });
 }
-
-document.addEventListener("DOMContentLoaded", function () {
-  const form = document.getElementById("registerForm");
-
-  if (!form) {
-    console.log("Registration form not found.");
-    return;
-  }
-
-  form.addEventListener("submit", function (event) {
-    event.preventDefault();
-
-    const name = document.getElementById("fullName").value.trim();
-    const level = document.getElementById("level").value;
-    const course = document.getElementById("course").value;
-    const message = document.getElementById("registerMessage");
-
-    if (!name || !level || !course) {
-      message.textContent = "Please complete all fields.";
-      return;
-    }
-
-    message.textContent =
-      "Welcome, " + name + "! Registration received. Insha'Allah!";
-
-    form.reset();
-  });
-});
