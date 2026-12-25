@@ -156,7 +156,50 @@ footer {
     </div>
 
   </section>
+<section id="registration" class="welcome">
+  <h2>📝 Member Registration</h2>
+  <p>Join the ILM & IMAN learning community.</p>
 
+  <form id="registerForm">
+
+    <p>
+      <label>Full Name</label>
+      <input
+        type="text"
+        id="fullName"
+        placeholder="Enter your full name"
+        required
+      >
+    </p>
+
+    <p>
+      <label>Learning Level</label>
+      <select id="level" required>
+        <option value="">Choose your level</option>
+        <option>Beginner</option>
+        <option>Intermediate</option>
+        <option>Advanced</option>
+      </select>
+    </p>
+
+    <p>
+      <label>Choose a Course</label>
+      <select id="course" required>
+        <option value="">Select a course</option>
+        <option>Qur'an Studies</option>
+        <option>Hadith Studies</option>
+        <option>Islamic History</option>
+        <option>Islamic Fiqh</option>
+        <option>Islamic Character</option>
+      </select>
+    </p>
+
+    <button type="submit">Register Now 📖</button>
+
+  </form>
+
+  <p id="registerMessage"></p>
+</section>
 </main>
 
 <footer>
