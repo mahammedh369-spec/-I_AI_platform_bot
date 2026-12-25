@@ -31,8 +31,14 @@ if (window.Telegram && window.Telegram.WebApp) {
   console.log("Telegram Mini App connected!");
 }
 document.addEventListener("DOMContentLoaded", () => {
+
   const form = document.getElementById("registerForm");
-  
+
+  if (!form) {
+    console.error("Registration form not found!");
+    return;
+  }
+
   form.addEventListener("submit", (event) => {
     event.preventDefault();
 
@@ -47,8 +53,10 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     message.textContent =
-      "Registration successful! Welcome to ILM & IMAN, " + name + ". Insha'Allah!";
+      "Registration successful! Welcome to ILM & IMAN, " +
+      name + ". Insha'Allah!";
 
     form.reset();
   });
+
 });
